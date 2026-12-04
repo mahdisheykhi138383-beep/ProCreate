@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="/assets/src/output.css">
+    <link rel="stylesheet" href="/assets/icon/fontawesome-free-7.3.1-web/css/all.min.css">
+
+    <title>Art is for everyone | Procreate</title>
+</head>
+
+<body class="font-sans">
+
+    <header class="relative min-h-[80vh] px-6 md:px-12 py-8 flex flex-col bg-black overflow-hidden">
+
+        <!-- Background Video -->
+        <video muted loop playsinline autoplay preload="metadata" class="absolute inset-0 w-full h-full object-cover"
+            aria-hidden="true">
+
+            <source src="/assets/video/backVideo.mp4" type="video/mp4">
+        </video>
+
+
+        <!-- Background Overlay -->
+        <div class="absolute inset-0 bg-gradient-to-b from-black/10 via-black/40 to-black" aria-hidden="true">
+        </div>
+
+
+        <!-- Navigation -->
+        <nav class="relative z-20 flex justify-between items-center">
+
+            <!-- Logo -->
+            <a href="/">
+                <img src="/assets/img/Logo/Procreate_idiWCteHB5_0.png" alt="Procreate" class="w-40">
+            </a>
+
+
+            <!-- Navigation Links -->
+            <div class="flex items-center gap-4 text-white">
+
+
+                <!-- Apps Dropdown -->
+                <div class="relative group">
+
+                    <button type="button" class="flex items-center gap-1 font-semibold" aria-haspopup="true"
+                        aria-expanded="false">
+
+                        Apps
+                        <span class="text-xs" aria-hidden="true">⌄</span>
+
+                    </button>
+
+
+                    <!-- Dropdown Container -->
+                    <div class="absolute top-full left-1/2 -translate-x-1/2
+                               z-20 mt-4 w-72
+                               invisible opacity-0 pointer-events-none
+                               group-hover:visible group-hover:opacity-100
+                               group-hover:pointer-events-auto
+                               transition-all duration-200">
+
+                        <!-- Dropdown Notch -->
+                        <span class="absolute left-1/2 -top-2 -translate-x-1/2
+                                   w-5 h-5 rotate-45
+                                   bg-[#251e2b]/70
+                                   backdrop-blur-2xl" aria-hidden="true">
+                        </span>
+
+
+                        <!-- Dropdown Panel -->
+                        <div class="relative z-10 p-4
+                                   rounded-3xl
+                                   bg-[#251e2b]/70
+                                   backdrop-blur-2xl
+                                   shadow-xl">
+
+                            <!-- Dropdown Item 1 -->
+                            <a href="#" class="flex items-center gap-4
+                                       rounded-2xl px-2 py-3
+                                       transition-colors duration-200
+                                       hover:bg-white/10">
+
+                                <img src="/assets/img/Logo/idychgcKPX_1794818489737.jpeg" alt="Procreate for iPad"
+                                    class="w-12 h-12 rounded-2xl shrink-0">
+
+                                <div class="flex flex-col">
+
+                                    <p class="text-white font-semibold text-base">
+                                        Procreate for iPad
+                                    </p>
+
+                                    <p class="text-gray-400 text-sm">
+                                        Sketch. Paint. Create.
+                                    </p>
+
+                                </div>
+
+                            </a>
+
+
+                            <!-- Dropdown Item 2 -->
+                            <a href="#" class="flex items-center gap-4
+                                       rounded-2xl px-2 py-3
+                                       transition-colors duration-200
+                                       hover:bg-white/10">
+
+                                <img src="/assets/img/Logo/idychgcKPX_1794818489737.jpeg" alt="Procreate Dreams"
+                                    class="w-12 h-12 rounded-2xl shrink-0">
+
+                                <div class="flex flex-col">
+
+                                    <p class="text-white font-semibold text-base">
+                                        Procreate Dreams
+                                    </p>
+
+                                    <p class="text-gray-400 text-sm">
+                                        Edit. Animate. Create.
+                                    </p>
+
+                                </div>
+
+                            </a>
+
+
+                            <!-- Dropdown Item 3 -->
+                            <a href="#" class="flex items-center gap-4
+                                       rounded-2xl px-2 py-3
+                                       transition-colors duration-200
+                                       hover:bg-white/10">
+
+                                <img src="/assets/img/Logo/idychgcKPX_1794818489737.jpeg" alt="Procreate Pocket"
+                                    class="w-12 h-12 rounded-2xl shrink-0">
+
+                                <div class="flex flex-col">
+
+                                    <p class="text-white font-semibold text-base">
+                                        Procreate Pocket
+                                    </p>
+
+                                    <p class="text-gray-400 text-sm">
+                                        Sketch & Paint on iPhone.
+                                    </p>
+
+                                </div>
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Learning -->
+                <button type="button" class="flex items-center gap-1 font-semibold" aria-haspopup="true"
+                    aria-expanded="false">
+
+                    Learning
+                    <span class="text-xs" aria-hidden="true">⌄</span>
+
+                </button>
+
+
+                <!-- Company -->
+                <button type="button" class="flex items-center gap-1 font-semibold" aria-haspopup="true"
+                    aria-expanded="false">
+
+                    Company
+                    <span class="text-xs" aria-hidden="true">⌄</span>
+
+                </button>
+
+            </div>
+
+        </nav>
+
+
+        <!-- Hero Section -->
+        <section class="relative z-10 flex flex-1 flex-col
+                   items-center justify-end gap-6
+                   pb-14 text-center text-white">
+
+            <h2 class="text-2xl font-semibold">
+                Creative tools made for you
+            </h2>
+
+            <h1 class="text-4xl md:text-5xl font-bold">
+                Art is for everyone.
+            </h1>
+
+            <p class="max-w-xl font-semibold">
+                Amplify your creativity with our powerful and intuitive apps,
+                made for creative professionals and aspiring artists.
+            </p>
+
+        </section>
+
+    </header>
+
+    <main class="min-h-[100dvh] bg-black px-30 py-10">
+
+
+        <section class="grid grid-cols-8 gap-x-8 gap-y-4 w-full">
+            <div
+                class="min-h-[100dvh] col-span-4 bg-amber-300 rounded-3xl hover:scale-[1.02] transition-all duration-300 bg-[linear-gradient(rgba(0,0,0,0.2),rgba(0,0,0,0.2)),url('/assets/img/Landing/02.jpg')] bg-cover bg-center overflow-hidden border border-gray-800">
+
+                <div class="text-white flex flex-col gap-6 justify-start items-center p-14">
+
+                    <div class="text-white"><span class="text-3xl font-bold">Pro</span><span
+                            class="text-3xl ">create</span></div>
+
+                    <h2 class="font-semibold text-4xl">Complete art studio.</h2>
+
+                    <div class="flex gap-2">
+                        <button class="border-0 bg-gray-700 hover:bg-gray-600 px-4 py-2 rounded-3xl">Learn more</button>
+                        <button class="border-0 bg-blue-500 hover:bg-blue-400 px-4 py-2 rounded-3xl">Buy now</button>
+                    </div>
+
+                    <p class="text-gray-600 font-medium text-base">USD 14.99 USD. Once.</p>
+
+                </div>
+
+            </div>
+            <div
+                class="min-h-[100dvh] col-span-4 bg-[#0e0e0e] rounded-3xl hover:scale-[1.02] transition-all duration-300 overflow-hidden flex flex-col border border-gray-800">
+
+                <div class="text-white flex flex-col gap-6 justify-start items-center px-14 pt-14 pb-6">
+
+                    <div class="text-white"><span class="text-3xl font-bold">Pro</span><span
+                            class="text-3xl ">create</span><span class="text-3xl"> Pocket</span></div>
+
+                    <h2 class="font-semibold text-4xl">Your creative companion.</h2>
+
+                    <div class="flex gap-2">
+                        <button class="border-0 bg-gray-700 hover:bg-gray-600 px-4 py-2 rounded-3xl">Learn more</button>
+                        <button class="border-0 bg-blue-500 hover:bg-blue-400 px-4 py-2 rounded-3xl">Buy now</button>
+                    </div>
+
+                    <p class="text-gray-600 font-medium text-base">USD 6.99 USD. Once.</p>
+
+                </div>
+                <div
+                    class="flex flex-1 bg-[#121212] bg-[linear-gradient(rgba(0,0,0,0.2),rgba(0,0,0,0.2)),url('/assets/img/Landing/03.jpg')] bg-contain bg-center bg-no-repeat">
+                </div>
+
+            </div>
+            <div
+                class="min-h-[100dvh] col-start-1 col-end-4 bg-[#0e0e0e] rounded-3xl hover:scale-[1.02] transition-all duration-300 overflow-hidden flex flex-col border border-gray-800">
+
+                <div class="text-white flex flex-col gap-6 justify-start items-start px-14 pt-14 pb-0">
+
+                    <div class="text-white"><span class="text-3xl font-bold">Pro</span><span
+                            class="text-3xl ">create</span><span class="text-3xl text-red-800 font-light">Dreams</span>
+                    </div>
+
+                    <h2 class="font-semibold text-4xl">Animate on iPad.</h2>
+
+                    <div class="flex gap-2">
+                        <button class="border-0 bg-gray-700 hover:bg-gray-600 px-4 py-2 rounded-3xl">Learn more</button>
+                        <button class="border-0 bg-blue-500 hover:bg-blue-400 px-4 py-2 rounded-3xl">Buy now</button>
+                    </div>
+
+                    <p class="text-gray-600 font-medium text-base">USD 6.99 USD. Once.</p>
+
+                </div>
+                <div
+                    class="flex flex-1 bg-[#121212] bg-[linear-gradient(rgba(0,0,0,0.2),rgba(0,0,0,0.2)),url('/assets/img/Landing/04.jpg')] bg-cover bg-bottom ">
+                </div>
+
+            </div>
+            <div
+                class="min-h-[100dvh] col-start-4 col-end-9 bg-amber-300 rounded-3xl hover:scale-[1.02] transition-all duration-300 bg-[linear-gradient(rgba(0,0,0,0.2),rgba(0,0,0,0.2)),url('/assets/img/Landing/05.jpg')] bg-cover bg-center overflow-hidden border border-gray-800 flex flex-col">
+
+                <div class="text-white flex flex-col gap-6 justify-between items-start p-14 flex-1">
+
+                    <div class="text-white">
+                        <span class="text-md"><i class="fa-solid fa-star"></i></span>
+                        <span class="text-md font-semibold">RESOURCES</span>
+                    </div>
+
+                    <div class="flex justify-between items-center">
+                        <h2 class="font-semibold text-4xl max-w-lg">Learn about our apps on the Help Center.</h2>
+
+                        <button class=" border-0 bg-[#262626] px-4 py-2 rounded-3xl">Learn More</button>
+                    </div>
+
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="w-full text-white py-10 flex flex-col gap-10">
+
+            <p class="text-gray-500 font-medium">LEARN & SUPPORT</p>
+
+            <h2 class="text-6xl font-semibold max-w-2xl">Everything you need to get started.</h2>
+
+            <div class="flex flex-row gap-8">
+
+                <div class="flex flex-col gap-4 w-1/2">
+                    <div class="relative w-full group">
+                        <img src="/assets/img/Landing/06.jpg" alt=""
+                            class="w-full h-110 rounded-3xl object-center hover:scale-[1.02] transition-all duration-300">
+
+                        <button
+                            class=" bg-gray-600 group-hover:bg-gray-500 transition-colors duration-300 rounded-full size-12 absolute bottom-6 right-6"><i
+                                class="fa-solid fa-play"></i></button>
+                    </div>
+
+                    <div class="flex flex-col gap-4">
+                        <h3 class="text-3xl font-semibold">Procreate Beginners Series</h3>
+
+                        <p class="font-light text-gray-300 max-w-xl">Create stunning digital art, all while learning
+                            about the powerful tools and rich features of Procreate.</p>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-4 w-1/2">
+                    <div class="relative w-full group">
+                        <img src="/assets/img/Landing/07.jpg" alt=""
+                            class="w-full h-110 rounded-3xl object-center hover:scale-[1.02] transition-all duration-300">
+
+                        <button
+                            class=" bg-gray-600 group-hover:bg-gray-500 transition-colors duration-300 rounded-full size-12 absolute bottom-6 right-6"><i
+                                class="fa-solid fa-arrow-right"></i></button>
+
+                    </div>
+
+                    <div class="flex flex-col gap-4">
+                        <h3 class="text-3xl font-semibold">Lesson ideas</h3>
+
+                        <p class="font-light text-gray-300 max-w-xl">Explore our ever-growing collection of creative
+                            learning resources for the classroom.</p>
+                    </div>
+                </div>
+
+
+            </div>
+        </section>
+
+        <section class="w-full text-white py-10">
+            <div class="border border-gray-500 rounded-3xl bg-[#121212] p-12 min-h-96 flex flex-col justify-between">
+                <h2 class="text-6xl font-semibold">We're hiring engineers.</h2>
+                <div class="flex justify-between">
+                    <p class="text-xl font-semibold max-w-lg">Solve complex technical problems and lead people in
+                        pursuit of our ambitious roadmap.</p>
+
+                    <div class="flex gap-2 items-center">
+                        <button class="border-0 bg-gray-700 hover:bg-gray-600 px-4 py-2 rounded-3xl">Learn more</button>
+                        <button class="border-0 bg-blue-500 hover:bg-blue-400 px-4 py-2 rounded-3xl">Apply</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="w-full text-white py-10">
+            <div class="flex flex-col gap-4 items-start">
+                <h3 class="font-semibold text-lg text-gray-400">STORIES & INSIGHT</h3>
+
+                <h3 class="text-5xl font-semibold">Explore the layers of Procreate.</h3>
+
+                <p class="text-xl">Artist profiles, creative events, and news from our team — read our stories here.</p>
+
+                <button class="border-0 bg-gray-700 hover:bg-gray-600 px-4 py-2 rounded-3xl">Learn more</button>
+            </div>
+        </section>
+    </main>
+
+
+    <footer class="bg-[#141414] px-30 py-10">
+        <div>
+
+            <div class="mb-6">
+                <div class="text-white"><span class="text-3xl font-bold">Pro</span><span class="text-3xl ">create</span>
+                </div>
+
+                <h2 class="text-xl font-medium text-[#787878]">Art is for everyone.</h2>
+            </div>
+
+            <div class="flex justify-between border-b border-gray-600 py-8">
+
+                <div class="flex gap-12">
+
+                    <div class="flex flex-col gap-3 mt-4">
+                        <h3 class="font-semibold text-lg text-white">Procreate for iPad</h3>
+
+                        <ul class="flex flex-col gap-1 text-[#787878]">
+                            <li><a href="#">Overview</a></li>
+                            <li><a href="#">What's new</a></li>
+                            <li><a href="#">Handbook</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="flex flex-col gap-3 mt-4">
+                        <h3 class="font-semibold text-lg text-white">Procreate Dreams</h3>
+
+                        <ul class="flex flex-col gap-1 text-[#787878]">
+                            <li><a href="#">Overview</a></li>
+                            <li><a href="#">What's new</a></li>
+                            <li><a href="#">Handbook</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="flex flex-col gap-3 mt-4">
+                        <h3 class="font-semibold text-lg text-white">Procreate Pocket</h3>
+
+                        <ul class="flex flex-col gap-1 text-[#787878]">
+                            <li><a href="#">Handbook</a></li>
+                        </ul>
+                    </div>
+
+                </div>
+                <div class="flex gap-12">
+
+                    <div class="flex flex-col gap-3 mt-4">
+                        <h3 class="font-semibold text-lg text-white">Company</h3>
+
+                        <ul class="flex flex-col gap-1 text-[#787878]">
+                            <li><a href="#">Who we are</a></li>
+                            <li><a href="#">Stories & Insight</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">Brand use</a></li>
+                            <li><a href="#">Statement on AI</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="flex flex-col gap-3 mt-4">
+                        <h3 class="font-semibold text-lg text-white">Learn & Support</h3>
+
+                        <ul class="flex flex-col gap-1 text-[#787878]">
+                            <li><a href="#">Help Center</a></li>
+                            <li><a href="#">Talk to the team</a></li>
+                            <li><a href="#">Beginners Series</a></li>
+                            <li><a href="#">Education</a></li>
+                            <li><a href="#">Discussions</a></li>
+                        </ul>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="mt-8 flex justify-between">
+                <div>
+
+                    <span><i class="fa-solid fa-earth-americas text-gray-800"></i></span>
+
+                    <select id="language" class="bg-transparent  text-white border-0 rounded-lg px-4 py-2">
+                        <option value="en" class="bg-gray-600 border-0">English (US)</option>
+                        <option value="fa" class="bg-gray-600">Persian</option>
+                        <option value="fr" class="bg-gray-600">French</option>
+                    </select>
+
+                    <h3 class="text-white font-medium">
+                        Made in Australia.</h3>
+
+                    <p class="mt-4 max-w-lg text-[#787878]">Copyright 2026 Savage Interactive. All rights reserved.
+                        Procreate® is a registered trademark of Savage Interactive Pty Ltd.</p>
+                </div>
+
+
+                <div>
+                    <div class="flex gap-6">
+                        <ul class="flex flex-col gap-1 text-[#787878]">
+                                <li><a href="#">Instagram</a></li>
+                                <li><a href="#">YouTube</a></li>
+                                <li><a href="#">X (formerly Twitter)</a></li>
+                                <li><a href="#">TikTok</a></li>
+                        </ul>
+
+                        <ul class="flex flex-col gap-1 text-[#787878]">
+                                <li><a href="#">Privacy Policy</a></li>
+                                <li><a href="#">Terms & Conditions</a></li>
+                                <li><a href="#">Cookies Policy</a></li>
+                        </ul>
+
+                    </div>
+                </div>
+            </div>
+
+
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
